@@ -1,0 +1,860 @@
+/* Photonest workspace styles (complements AtlantaFX PrimerDark / PrimerLight). */
+
+.photonest-root {
+    -fx-background-color: -color-bg-default;
+}
+
+.main-menu-bar {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-muted;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.tool-options-bar {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 5px 12px;
+    -fx-min-height: 32px;
+}
+
+.tool-options-badge {
+    -fx-background-color: -color-accent-subtle;
+    -fx-text-fill: -color-accent-fg;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 8px;
+    -fx-background-radius: 4px;
+}
+
+.tool-options-summary {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+}
+
+.tool-strip {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 1px 0 0;
+    -fx-padding: 8px 6px;
+    -fx-min-width: 48px;
+    -fx-pref-width: 48px;
+}
+
+.tool-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 6px;
+    -fx-padding: 7px;
+    -fx-min-width: 34px;
+    -fx-min-height: 34px;
+    -fx-cursor: hand;
+}
+
+.tool-button:hover {
+    -fx-background-color: -color-neutral-subtle;
+}
+
+.tool-button:selected {
+    -fx-background-color: -color-accent-subtle;
+    -fx-border-color: -color-accent-emphasis;
+    -fx-border-width: 1px;
+}
+
+.tool-button:focused {
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 1.5px;
+}
+
+.icon-svg {
+    -fx-fill: -color-fg-default;
+}
+
+.icon-svg-muted {
+    -fx-fill: -color-fg-muted;
+}
+
+.icon-svg-accent {
+    -fx-fill: -color-accent-fg;
+}
+
+.workspace-split {
+    -fx-background-color: -color-bg-default;
+    -fx-padding: 0;
+}
+
+.workspace-split > .split-pane-divider {
+    -fx-background-color: -color-border-default;
+    -fx-padding: 0 1px 0 1px;
+}
+
+/* Neutral grey in both themes so image colours are judged accurately. */
+.canvas-surround {
+    -fx-background-color: #2b2b2b;
+}
+
+.canvas-surround.drag-drop-active {
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 2px;
+    -fx-border-style: dashed;
+}
+
+.empty-state {
+    -fx-background-color: #242424;
+    -fx-border-color: #3a3a3a;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 28px 36px;
+    -fx-spacing: 14px;
+    -fx-alignment: center;
+    -fx-min-width: 380px;
+}
+
+.empty-title {
+    -fx-text-fill: #ececec;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.empty-subtitle {
+    -fx-text-fill: #a0a0a0;
+    -fx-font-size: 13px;
+}
+
+.empty-action-button {
+    -fx-padding: 7px 16px;
+    -fx-font-size: 13px;
+}
+
+.recent-files-box {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: #343434;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 12px;
+    -fx-spacing: 6px;
+    -fx-min-width: 300px;
+}
+
+.recent-files-title {
+    -fx-text-fill: #b8b8b8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.recent-files-list {
+    -fx-spacing: 2px;
+}
+
+.recent-file-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dcdcdc;
+    -fx-font-size: 12px;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.recent-file-button:hover {
+    -fx-background-color: #30363d;
+    -fx-text-fill: #ffffff;
+}
+
+.drop-hint {
+    -fx-text-fill: #8c8c8c;
+    -fx-font-size: 12px;
+}
+
+.editor-tabs > .tab-header-area {
+    -fx-background-color: -color-bg-subtle;
+    -fx-padding: 2px 4px 0 4px;
+}
+
+.editor-tabs > .tab-header-area > .tab-header-background {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.editor-tabs > .tab-content-area {
+    -fx-background-color: #2b2b2b;
+}
+
+/* Layers Panel */
+.layers-panel {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 0 0 1px;
+}
+
+.panel-header-bar {
+    -fx-background-color: -color-bg-default;
+    -fx-border-color: -color-border-muted;
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 7px 12px;
+}
+
+.panel-header {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.layers-controls {
+    -fx-padding: 10px 10px 8px 10px;
+    -fx-border-color: -color-border-muted;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.panel-field-label {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+}
+
+.opacity-value-label {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+    -fx-min-width: 38px;
+    -fx-alignment: center-right;
+}
+
+.layers-list {
+    -fx-background-color: -color-bg-default;
+    -fx-background-insets: 0;
+    -fx-padding: 4px;
+}
+
+.layer-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 4px 6px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: transparent;
+    -fx-border-width: 1px;
+}
+
+.layer-cell:filled:hover {
+    -fx-background-color: -color-neutral-subtle;
+}
+
+.layer-cell:filled:selected {
+    -fx-background-color: -color-accent-subtle;
+    -fx-border-color: -color-accent-emphasis;
+}
+
+.layer-cell.layer-row-hidden .layer-name-label,
+.layer-cell.layer-row-hidden .layer-thumbnail-frame {
+    -fx-opacity: 0.48;
+}
+
+.layer-cell.layer-drop-target {
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 2px 0 0 0;
+}
+
+.layer-row-icon-button {
+    -fx-background-color: transparent;
+    -fx-padding: 4px;
+    -fx-background-radius: 4px;
+    -fx-min-width: 24px;
+    -fx-min-height: 24px;
+    -fx-cursor: hand;
+}
+
+.layer-row-icon-button:hover {
+    -fx-background-color: -color-neutral-muted;
+}
+
+.layer-thumbnail-frame {
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px;
+    -fx-background-color: #2b2b2b;
+}
+
+.layer-name-label {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+}
+
+.layer-rename-field {
+    -fx-font-size: 12px;
+    -fx-padding: 2px 6px;
+}
+
+.layers-footer {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 6px 8px;
+}
+
+.panel-icon-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 4px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 4px;
+    -fx-padding: 5px;
+    -fx-min-width: 28px;
+    -fx-min-height: 28px;
+    -fx-cursor: hand;
+}
+
+.panel-icon-button:hover {
+    -fx-background-color: -color-neutral-subtle;
+}
+
+.panel-icon-button:focused {
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 1.5px;
+}
+
+/* Status Bar */
+.status-bar {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 4px 12px;
+    -fx-spacing: 10px;
+    -fx-alignment: center-left;
+    -fx-min-height: 30px;
+    -fx-pref-height: 30px;
+}
+
+.status-zoom-button {
+    -fx-background-color: transparent;
+    -fx-border-color: -color-border-default;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 2px 8px;
+    -fx-font-size: 12px;
+}
+
+.status-meta {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+    -fx-padding: 0 4px;
+}
+
+.status-label {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+}
+
+.status-task-box {
+    -fx-spacing: 8px;
+}
+
+.status-task-label {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 11px;
+}
+
+.status-progress-bar {
+    -fx-pref-width: 110px;
+    -fx-min-width: 90px;
+    -fx-pref-height: 10px;
+}
+
+.status-cancel-button {
+    -fx-padding: 2px 8px;
+    -fx-font-size: 11px;
+}
+
+/* Dialogs */
+.photonest-dialog .dialog-content {
+    -fx-padding: 8px 4px 4px 4px;
+    -fx-min-width: 390px;
+}
+
+.dialog-grid {
+    -fx-hgap: 12px;
+    -fx-vgap: 10px;
+}
+
+.dialog-hint {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+}
+
+.dialog-value-label {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+    -fx-min-width: 38px;
+    -fx-alignment: center-right;
+}
+
+.validation-error {
+    -fx-text-fill: -color-danger-fg;
+    -fx-background-color: -color-danger-subtle;
+    -fx-padding: 6px 10px;
+    -fx-background-radius: 4px;
+    -fx-font-size: 12px;
+}
+
+.notice-banner {
+    -fx-text-fill: -color-warning-fg;
+    -fx-background-color: -color-warning-subtle;
+    -fx-border-color: -color-warning-muted;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 10px;
+    -fx-font-size: 12px;
+}
+
+/* Tool Options Bar & Toolbar Swatches */
+.tool-option-label {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+}
+
+.tool-option-value {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+    -fx-min-width: 36px;
+    -fx-alignment: center-right;
+}
+
+.tool-option-size-value {
+    -fx-min-width: 44px;
+}
+
+.tool-option-checkbox {
+    -fx-font-size: 12px;
+}
+
+.tool-option-button {
+    -fx-padding: 3px 10px;
+    -fx-font-size: 12px;
+}
+
+.tool-color-footer {
+    -fx-padding: 6px 0 2px 0;
+    -fx-border-color: -color-border-muted;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.tool-swatch-button {
+    -fx-background-color: transparent;
+    -fx-padding: 1px;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.tool-swatch-button:hover,
+.tool-swatch-button:focused {
+    -fx-border-color: -color-accent-fg;
+}
+
+.tool-color-action-button {
+    -fx-background-color: transparent;
+    -fx-padding: 3px;
+    -fx-background-radius: 4px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 4px;
+    -fx-min-width: 20px;
+    -fx-min-height: 20px;
+    -fx-cursor: hand;
+}
+
+.tool-color-action-button:hover {
+    -fx-background-color: -color-neutral-subtle;
+}
+
+/* Right Workspace Column */
+.right-column {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 0 0 1px;
+}
+
+.right-column .layers-panel {
+    -fx-border-width: 0;
+}
+
+.right-column-split {
+    -fx-background-color: -color-bg-subtle;
+    -fx-padding: 0;
+}
+
+.right-column-split > .split-pane-divider {
+    -fx-background-color: -color-border-default;
+    -fx-padding: 1px 0 1px 0;
+}
+
+/* Color Panel */
+.color-panel {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.color-panel-body {
+    -fx-padding: 8px 10px 10px 10px;
+}
+
+.color-slot-button {
+    -fx-padding: 3px 6px;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+
+.color-slot-button:selected {
+    -fx-background-color: -color-accent-subtle;
+    -fx-border-color: -color-accent-emphasis;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.color-slot-rect,
+.color-chip-rect,
+.tool-swatch-rect {
+    -fx-stroke: -color-border-default;
+    -fx-stroke-width: 1px;
+}
+
+.color-hex-field {
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 11px;
+    -fx-padding: 3px 6px;
+    -fx-pref-width: 78px;
+}
+
+.color-channel-label {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.color-value-label {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 11px;
+    -fx-alignment: center-right;
+}
+
+.color-chip-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.color-chip-button:hover,
+.color-chip-button:focused {
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 1px;
+}
+
+/* History Panel */
+.history-panel {
+    -fx-background-color: -color-bg-subtle;
+}
+
+.history-list {
+    -fx-background-color: -color-bg-default;
+    -fx-background-insets: 0;
+    -fx-padding: 4px;
+}
+
+.history-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-border-color: transparent;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.history-cell:filled:hover {
+    -fx-background-color: -color-neutral-subtle;
+}
+
+.history-cell.history-step-current {
+    -fx-background-color: -color-accent-subtle;
+    -fx-border-color: -color-accent-emphasis;
+}
+
+.history-cell.history-step-undone {
+    -fx-opacity: 0.48;
+}
+
+.history-step-index {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 11px;
+    -fx-min-width: 22px;
+}
+
+.history-step-label {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 12px;
+}
+
+/* Phase 3 Tool Options & Dialogs */
+.tool-option-combo {
+    -fx-font-size: 12px;
+    -fx-padding: 1px 4px;
+}
+
+.tool-option-primary-button {
+    -fx-padding: 3px 10px;
+    -fx-font-size: 12px;
+}
+
+.anchor-grid {
+    -fx-hgap: 4px;
+    -fx-vgap: 4px;
+}
+
+.anchor-cell-button {
+    -fx-min-width: 30px;
+    -fx-min-height: 28px;
+    -fx-pref-width: 30px;
+    -fx-pref-height: 28px;
+    -fx-padding: 2px;
+    -fx-font-size: 13px;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.anchor-cell-button:selected {
+    -fx-background-color: -color-accent-subtle;
+    -fx-border-color: -color-accent-emphasis;
+    -fx-border-width: 1.5px;
+    -fx-text-fill: -color-accent-fg;
+}
+
+/* Phase 4 Histogram Panel & Filter Dialogs */
+.histogram-panel {
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.histogram-header-bar {
+    -fx-padding: 4px 10px;
+}
+
+.histogram-mode-combo {
+    -fx-font-size: 11px;
+    -fx-padding: 1px 4px;
+    -fx-pref-width: 102px;
+}
+
+.histogram-panel-body {
+    -fx-padding: 5px 10px 6px 10px;
+}
+
+.histogram-canvas-frame {
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-background-color: -color-bg-default;
+}
+
+.histogram-placeholder {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 11px;
+}
+
+.histogram-footer {
+    -fx-padding: 1px 2px 0 2px;
+}
+
+.histogram-meta {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 11px;
+}
+
+.filter-dialog .filter-dialog-content {
+    -fx-min-width: 360px;
+}
+
+.filter-params-scroll {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0 6px 0 0;
+}
+
+.filter-params-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.filter-value-label {
+    -fx-min-width: 46px;
+}
+
+.filter-preview-bar {
+    -fx-padding: 8px 0 2px 0;
+    -fx-border-color: -color-border-muted;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.filter-preview-checkbox {
+    -fx-font-size: 12px;
+}
+
+.filter-reset-button,
+.filter-remove-point-button {
+    -fx-padding: 3px 10px;
+    -fx-font-size: 12px;
+}
+
+.levels-canvas-frame,
+.curves-canvas-frame {
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-background-color: #181b20;
+    -fx-padding: 1px;
+}
+
+/* Phase 5: Layer Tree, Masks, Clipping & Tool Mask Badge */
+.layer-clip-indicator {
+    -fx-text-fill: -color-accent-fg;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 2px 0 0;
+}
+
+.layer-group-toggle {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 11px;
+    -fx-padding: 1px 4px;
+    -fx-min-width: 18px;
+    -fx-min-height: 18px;
+    -fx-cursor: hand;
+}
+
+.layer-group-toggle:hover {
+    -fx-text-fill: -color-fg-default;
+    -fx-background-color: -color-neutral-subtle;
+    -fx-background-radius: 3px;
+}
+
+.layer-mask-thumbnail-frame {
+    -fx-border-color: -color-border-default;
+    -fx-border-width: 1px;
+    -fx-border-radius: 2px;
+    -fx-background-radius: 2px;
+    -fx-background-color: #1b1e23;
+    -fx-cursor: hand;
+}
+
+.mask-target-active {
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 2px;
+}
+
+.mask-disabled-badge {
+    -fx-opacity: 0.45;
+    -fx-border-color: -color-danger-fg;
+}
+
+.tool-options-mask-badge {
+    -fx-background-color: -color-accent-subtle;
+    -fx-text-fill: -color-accent-fg;
+    -fx-border-color: -color-accent-fg;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 2px 8px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* Phase 6 Text Dialog & Typography Controls */
+.text-dialog .text-dialog-area {
+    -fx-font-size: 14px;
+    -fx-min-height: 110px;
+}
+
+.text-style-toggle {
+    -fx-min-width: 28px;
+    -fx-pref-width: 28px;
+    -fx-padding: 3px 6px;
+}
+
+.text-style-bold {
+    -fx-font-weight: bold;
+}
+
+.text-style-italic {
+    -fx-font-style: italic;
+}
+
+
+/* Phase 7 Empty State Clear Recent, Shortcuts Dialog & Theme Surround */
+.clear-recent-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #9ca3af;
+    -fx-font-size: 11px;
+    -fx-padding: 2px 6px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.clear-recent-button:hover {
+    -fx-background-color: #30363d;
+    -fx-text-fill: #ffffff;
+}
+
+.theme-light .canvas-surround,
+.theme-light .editor-tabs > .tab-content-area {
+    -fx-background-color: #3f3f46;
+}
+
+.shortcuts-dialog {
+    -fx-min-width: 560px;
+    -fx-min-height: 460px;
+}
+
+.shortcuts-scroll {
+    -fx-background-color: transparent;
+    -fx-pref-width: 540px;
+    -fx-pref-height: 420px;
+}
+
+.shortcuts-sections {
+    -fx-padding: 8px 12px;
+}
+
+.shortcuts-category {
+    -fx-text-fill: -color-accent-fg;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 0 2px 0;
+}
+
+.shortcuts-grid {
+    -fx-hgap: 12px;
+    -fx-vgap: 5px;
+    -fx-padding: 0 0 4px 8px;
+}
+
+.shortcuts-key {
+    -fx-text-fill: -color-fg-default;
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.shortcuts-desc {
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 12px;
+}
