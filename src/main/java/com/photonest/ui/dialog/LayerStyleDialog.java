@@ -75,7 +75,7 @@ public final class LayerStyleDialog extends Dialog<LayerStyle> {
         GridPane grid = new GridPane();
         grid.setHgap(10);
         grid.setVgap(8);
-        grid.setPadding(new Insets(10, 12, 10, 12));
+        grid.setPadding(new Insets(0, 0, 6, 0));
 
         int row = 0;
         grid.add(shadowCheck, 0, row++, 2, 1);
@@ -106,7 +106,7 @@ public final class LayerStyleDialog extends Dialog<LayerStyle> {
         grid.add(glowRadius, 1, row++);
 
         VBox content = new VBox(8, grid, previewCheck);
-        content.setPadding(new Insets(6));
+        content.setPadding(new Insets(16, 16, 6, 16));
         getDialogPane().setContent(content);
         getDialogPane().getStyleClass().add("layer-style-dialog");
 

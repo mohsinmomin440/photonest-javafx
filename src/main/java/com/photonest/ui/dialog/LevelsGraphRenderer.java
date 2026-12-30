@@ -25,7 +25,7 @@ final class LevelsGraphRenderer {
     private static final double RAMP_BAR_HEIGHT = 14.0;
     private static final double PAD_X = 8.0;
 
-    private static final Color PLOT_BG = Color.web("#181b20");
+    private static final Color PLOT_BG = Color.web("#191919");
     private static final Color LUT_GUIDE_COLOR = Color.rgb(255, 255, 255, 0.35);
 
     private LevelsGraphRenderer() {}
@@ -81,7 +81,7 @@ final class LevelsGraphRenderer {
         gc.strokeLine(xG, 4.0, xG, plotBottom);
         gc.strokeLine(xW, 4.0, xW, plotBottom);
 
-        gc.setFill(Color.web("#252930"));
+        gc.setFill(Color.web("#2a2a2a"));
         gc.fillRect(0, plotBottom, w, MARKER_TRACK_HEIGHT);
         drawTriangleMarker(gc, xB, plotBottom + 2.0, Color.web("#111317"), Color.web("#d1d5db"));
         drawTriangleMarker(gc, xG, plotBottom + 2.0, Color.web("#7b8494"), Color.web("#e5e7eb"));

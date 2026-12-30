@@ -38,8 +38,11 @@ import javafx.scene.paint.ImagePattern;
  */
 public final class CanvasView extends Pane {
 
-    private static final Color SURROUND_COLOR = Color.web("#2b2b2b");
-    private static final Color BORDER_COLOR = Color.web("#555555");
+    /** Neutral greys; keep in step with {@code -photonest-surround} in the theme stylesheets. */
+    private static final Color SURROUND_DARK = Color.web("#181818");
+    private static final Color SURROUND_LIGHT = Color.web("#c6c6c6");
+    private static final Color BORDER_DARK = Color.web("#4a4a4a");
+    private static final Color BORDER_LIGHT = Color.web("#9a9a9a");
     private static final int CHECKER_LIGHT = 0xFFD0D0D0;
     private static final int CHECKER_DARK = 0xFFA4A4A4;
     private static final int CHECKER_TILE_SIZE = 12;
@@ -545,7 +548,7 @@ public final class CanvasView extends Pane {
             return;
         }
         GraphicsContext gc = imageCanvas.getGraphicsContext2D();
-        gc.setFill(SURROUND_COLOR);
+        gc.setFill(context.isDarkTheme() ? SURROUND_DARK : SURROUND_LIGHT);
         gc.fillRect(0, 0, vw, vh);
 
         Document doc = session.document();
@@ -575,7 +578,7 @@ public final class CanvasView extends Pane {
         gc.drawImage(displayImage, dx, dy, dw, dh);
         gc.setImageSmoothing(true);
 
-        gc.setStroke(BORDER_COLOR);
+        gc.setStroke(context.isDarkTheme() ? BORDER_DARK : BORDER_LIGHT);
         gc.setLineWidth(1.0);
         gc.strokeRect(Math.floor(dx) - 0.5, Math.floor(dy) - 0.5, Math.ceil(dw) + 1.0, Math.ceil(dh) + 1.0);
     }

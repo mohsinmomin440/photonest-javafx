@@ -231,6 +231,9 @@ public final class ColorPanel extends VBox {
         configureChannelRow(grid, 1, "G", greenSlider, greenValueLabel, "Green channel (0 to 255)", "Green Channel");
         configureChannelRow(grid, 2, "B", blueSlider, blueValueLabel, "Blue channel (0 to 255)", "Blue Channel");
 
+        redSlider.getStyleClass().add("color-slider-red");
+        greenSlider.getStyleClass().add("color-slider-green");
+        blueSlider.getStyleClass().add("color-slider-blue");
         return grid;
     }
 

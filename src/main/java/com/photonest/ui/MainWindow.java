@@ -52,6 +52,8 @@ public final class MainWindow extends BorderPane {
 
     private record TabEntry(Tab tab, CanvasView canvasView, Runnable disposeListeners) {}
 
+    private static final double MIN_COLUMN_HEIGHT_FOR_HISTOGRAM = 640.0;
+
     private final EditorContext context;
     private final EditorActions.UiPrompter prompter;
     private final boolean manageThemeDirectly;
@@ -294,8 +296,8 @@ public final class MainWindow extends BorderPane {
         centerSurround.getChildren().addAll(emptyStateCard, tabPane);
         StackPane.setAlignment(emptyStateCard, Pos.CENTER);
 
-        layersPanel.setMinHeight(140.0);
-        historyPanel.setMinHeight(110.0);
+        layersPanel.setMinHeight(210.0);
+        historyPanel.setMinHeight(90.0);
         SplitPane lowerRightSplit = new SplitPane(layersPanel, historyPanel);
         lowerRightSplit.setOrientation(Orientation.VERTICAL);
         lowerRightSplit.getStyleClass().add("right-column-split");
@@ -304,8 +306,12 @@ public final class MainWindow extends BorderPane {
 
         VBox rightColumn = new VBox(colorPanel, histogramPanel, lowerRightSplit);
         rightColumn.getStyleClass().add("right-column");
-        rightColumn.setMinWidth(240.0);
-        rightColumn.setPrefWidth(280.0);
+        rightColumn.setMinWidth(284.0);
+        rightColumn.setPrefWidth(300.0);
+        // In a short window the layer list matters more than the histogram.
+        histogramPanel.visibleProperty().bind(
+                rightColumn.heightProperty().greaterThanOrEqualTo(MIN_COLUMN_HEIGHT_FOR_HISTOGRAM));
+        histogramPanel.managedProperty().bind(histogramPanel.visibleProperty());
 
         SplitPane splitPane = new SplitPane(centerSurround, rightColumn);
         splitPane.getStyleClass().add("workspace-split");

@@ -135,7 +135,7 @@ public final class HistoryPanel extends VBox {
             List<Edit> entries = history.entries();
             currentIndex = history.currentIndex();
 
-            if (!entriesMatchCache(entries)) {
+            if (stepListView.getItems().isEmpty() || !entriesMatchCache(entries)) {
                 cachedEntries.clear();
                 cachedEntries.addAll(entries);
                 List<HistoryStep> steps = new ArrayList<>(entries.size() + 1);

@@ -19,7 +19,7 @@ public final class OverlayRenderer {
 
     private static final Color CURSOR_OUTER_COLOR = Color.BLACK;
     private static final Color CURSOR_INNER_COLOR = Color.WHITE;
-    private static final Color PRIMARY_COLOR = Color.web("#38BDF8");
+    private static final Color PRIMARY_COLOR = Color.web("#45C8B8");
     private static final Color GUIDE_COLOR = Color.web("#22D3EE");
     private static final Color SELECTION_DARK = Color.BLACK;
     private static final Color SELECTION_LIGHT = Color.WHITE;

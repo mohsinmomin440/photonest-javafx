@@ -44,7 +44,7 @@ final class LayerListCell extends ListCell<Layer> {
     static final int MASK_THUMB_SIZE = 24;
     private static final int THUMB_CHECKER_LIGHT = 0xFFD4D4D4;
     private static final int THUMB_CHECKER_DARK = 0xFFA6A6A6;
-    private static final int THUMB_OUTER_BG = 0xFF2B2B2B;
+    private static final int THUMB_OUTER_BG = 0x00000000;
 
     interface Host {
         DataFormat dragFormat();

@@ -40,10 +40,10 @@ public final class CurvesDialog extends Dialog<CurvesParams> {
 
     public static final int CURVE_SIZE = 256;
     private static final double HIT_RADIUS = 10.0;
-    private static final Color PLOT_BG = Color.web("#181b20");
+    private static final Color PLOT_BG = Color.web("#191919");
     private static final Color GRID_COLOR = Color.rgb(255, 255, 255, 0.11);
     private static final Color DIAG_COLOR = Color.rgb(255, 255, 255, 0.24);
-    private static final Color HANDLE_ACCENT = Color.web("#3b82f6");
+    private static final Color HANDLE_ACCENT = Color.web("#45c8b8");
 
     private final FilterPreviewSession<CurvesParams> previewSession;
     private final FilterDialogSupport.Controls sharedControls;

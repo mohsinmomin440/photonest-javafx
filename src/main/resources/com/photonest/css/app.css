@@ -1,4 +1,4 @@
-/* Photonest workspace styles (complements AtlantaFX PrimerDark / PrimerLight). */
+/* Photonest workspace styles. Colours come from theme-dark.css / theme-light.css, never from here. */
 
 .photonest-root {
     -fx-background-color: -color-bg-default;
@@ -7,7 +7,7 @@
 .main-menu-bar {
     -fx-background-color: -color-bg-subtle;
     -fx-border-color: -color-border-muted;
-    -fx-border-width: 0 0 1px 0;
+    -fx-border-width: 0;
 }
 
 .tool-options-bar {
@@ -15,15 +15,16 @@
     -fx-border-color: -color-border-default;
     -fx-border-width: 0 0 1px 0;
     -fx-padding: 5px 12px;
-    -fx-min-height: 32px;
+    -fx-min-height: 40px;
+    -fx-pref-height: 40px;
 }
 
 .tool-options-badge {
     -fx-background-color: -color-accent-subtle;
     -fx-text-fill: -color-accent-fg;
-    -fx-font-size: 11px;
+    -fx-font-size: 12px;
     -fx-font-weight: bold;
-    -fx-padding: 2px 8px;
+    -fx-padding: 3px 10px;
     -fx-background-radius: 4px;
 }
 
@@ -37,18 +38,19 @@
     -fx-border-color: -color-border-default;
     -fx-border-width: 0 1px 0 0;
     -fx-padding: 8px 6px;
-    -fx-min-width: 48px;
-    -fx-pref-width: 48px;
 }
 
 .tool-button {
     -fx-background-color: transparent;
+    -fx-background-insets: 0;
     -fx-background-radius: 6px;
     -fx-border-color: transparent;
     -fx-border-radius: 6px;
-    -fx-padding: 7px;
-    -fx-min-width: 34px;
-    -fx-min-height: 34px;
+    -fx-padding: 0;
+    -fx-min-width: 32px;
+    -fx-pref-width: 32px;
+    -fx-min-height: 32px;
+    -fx-pref-height: 32px;
     -fx-cursor: hand;
 }
 
@@ -57,9 +59,11 @@
 }
 
 .tool-button:selected {
-    -fx-background-color: -color-accent-subtle;
-    -fx-border-color: -color-accent-emphasis;
-    -fx-border-width: 1px;
+    -fx-background-color: -color-accent-emphasis;
+}
+
+.tool-button:selected .icon-svg {
+    -fx-fill: -color-fg-emphasis;
 }
 
 .tool-button:focused {
@@ -86,12 +90,17 @@
 
 .workspace-split > .split-pane-divider {
     -fx-background-color: -color-border-default;
-    -fx-padding: 0 1px 0 1px;
+    -fx-padding: 0 2px 0 2px;
+}
+
+.workspace-split > .split-pane-divider > .horizontal-grabber,
+.right-column-split > .split-pane-divider > .vertical-grabber {
+    -fx-background-color: transparent;
 }
 
 /* Neutral grey in both themes so image colours are judged accurately. */
 .canvas-surround {
-    -fx-background-color: #2b2b2b;
+    -fx-background-color: -photonest-surround;
 }
 
 .canvas-surround.drag-drop-active {
@@ -101,36 +110,36 @@
 }
 
 .empty-state {
-    -fx-background-color: #242424;
-    -fx-border-color: #3a3a3a;
+    -fx-background-color: -color-bg-subtle;
+    -fx-border-color: -color-border-default;
     -fx-border-width: 1px;
-    -fx-border-radius: 10px;
-    -fx-background-radius: 10px;
-    -fx-padding: 28px 36px;
-    -fx-spacing: 14px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 36px 48px;
+    -fx-spacing: 16px;
     -fx-alignment: center;
-    -fx-min-width: 380px;
+    -fx-min-width: 420px;
 }
 
 .empty-title {
-    -fx-text-fill: #ececec;
-    -fx-font-size: 22px;
+    -fx-text-fill: -color-fg-default;
+    -fx-font-size: 26px;
     -fx-font-weight: bold;
 }
 
 .empty-subtitle {
-    -fx-text-fill: #a0a0a0;
-    -fx-font-size: 13px;
+    -fx-text-fill: -color-fg-muted;
+    -fx-font-size: 14px;
 }
 
 .empty-action-button {
-    -fx-padding: 7px 16px;
-    -fx-font-size: 13px;
+    -fx-padding: 9px 20px;
+    -fx-font-size: 14px;
 }
 
 .recent-files-box {
-    -fx-background-color: #1e1e1e;
-    -fx-border-color: #343434;
+    -fx-background-color: -color-bg-default;
+    -fx-border-color: -color-border-muted;
     -fx-border-width: 1px;
     -fx-border-radius: 6px;
     -fx-background-radius: 6px;
@@ -140,7 +149,7 @@
 }
 
 .recent-files-title {
-    -fx-text-fill: #b8b8b8;
+    -fx-text-fill: -color-fg-muted;
     -fx-font-size: 11px;
     -fx-font-weight: bold;
 }
@@ -151,7 +160,7 @@
 
 .recent-file-button {
     -fx-background-color: transparent;
-    -fx-text-fill: #dcdcdc;
+    -fx-text-fill: -color-fg-default;
     -fx-font-size: 12px;
     -fx-padding: 4px 8px;
     -fx-background-radius: 4px;
@@ -159,12 +168,11 @@
 }
 
 .recent-file-button:hover {
-    -fx-background-color: #30363d;
-    -fx-text-fill: #ffffff;
+    -fx-background-color: -color-neutral-subtle;
 }
 
 .drop-hint {
-    -fx-text-fill: #8c8c8c;
+    -fx-text-fill: -color-fg-muted;
     -fx-font-size: 12px;
 }
 
@@ -180,7 +188,7 @@
 }
 
 .editor-tabs > .tab-content-area {
-    -fx-background-color: #2b2b2b;
+    -fx-background-color: -photonest-surround;
 }
 
 /* Layers Panel */
@@ -191,10 +199,10 @@
 }
 
 .panel-header-bar {
-    -fx-background-color: -color-bg-default;
+    -fx-background-color: -color-bg-subtle;
     -fx-border-color: -color-border-muted;
-    -fx-border-width: 0 0 1px 0;
-    -fx-padding: 7px 12px;
+    -fx-border-width: 0;
+    -fx-padding: 9px 12px 5px 12px;
 }
 
 .panel-header {
@@ -204,7 +212,7 @@
 }
 
 .layers-controls {
-    -fx-padding: 10px 10px 8px 10px;
+    -fx-padding: 4px 12px 10px 12px;
     -fx-border-color: -color-border-muted;
     -fx-border-width: 0 0 1px 0;
 }
@@ -229,7 +237,7 @@
 
 .layer-cell {
     -fx-background-color: transparent;
-    -fx-padding: 4px 6px;
+    -fx-padding: 3px 6px;
     -fx-background-radius: 5px;
     -fx-border-radius: 5px;
     -fx-border-color: transparent;
@@ -242,7 +250,7 @@
 
 .layer-cell:filled:selected {
     -fx-background-color: -color-accent-subtle;
-    -fx-border-color: -color-accent-emphasis;
+    -fx-border-color: -color-accent-fg;
 }
 
 .layer-cell.layer-row-hidden .layer-name-label,
@@ -271,7 +279,7 @@
 .layer-thumbnail-frame {
     -fx-border-color: -color-border-default;
     -fx-border-width: 1px;
-    -fx-background-color: #2b2b2b;
+    -fx-background-color: -color-bg-inset;
 }
 
 .layer-name-label {
@@ -325,10 +333,25 @@
 
 .status-zoom-button {
     -fx-background-color: transparent;
-    -fx-border-color: -color-border-default;
-    -fx-border-radius: 4px;
-    -fx-background-radius: 4px;
-    -fx-padding: 2px 8px;
+    -fx-padding: 0;
+    -fx-font-size: 12px;
+}
+
+.status-zoom-button:hover {
+    -fx-background-color: -color-neutral-subtle;
+}
+
+.status-zoom-button > .label {
+    -fx-padding: 2px 4px 2px 8px;
+}
+
+.status-zoom-button > .arrow-button {
+    -fx-padding: 2px 8px 2px 4px;
+}
+
+.layers-list > .placeholder > .label,
+.history-list > .placeholder > .label {
+    -fx-text-fill: -color-fg-muted;
     -fx-font-size: 12px;
 }
 
@@ -366,7 +389,7 @@
 
 /* Dialogs */
 .photonest-dialog .dialog-content {
-    -fx-padding: 8px 4px 4px 4px;
+    -fx-padding: 16px 16px 6px 16px;
     -fx-min-width: 390px;
 }
 
@@ -497,21 +520,22 @@
 }
 
 .color-panel-body {
-    -fx-padding: 8px 10px 10px 10px;
+    -fx-padding: 4px 12px 12px 12px;
 }
 
 .color-slot-button {
-    -fx-padding: 3px 6px;
+    -fx-padding: 4px 8px;
     -fx-font-size: 11px;
     -fx-cursor: hand;
 }
 
 .color-slot-button:selected {
     -fx-background-color: -color-accent-subtle;
-    -fx-border-color: -color-accent-emphasis;
+    -fx-border-color: -color-accent-fg;
     -fx-border-width: 1px;
     -fx-border-radius: 4px;
     -fx-background-radius: 4px;
+    -fx-text-fill: -color-fg-default;
 }
 
 .color-slot-rect,
@@ -574,6 +598,7 @@
     -fx-border-color: transparent;
     -fx-border-width: 1px;
     -fx-cursor: hand;
+    -fx-cell-size: 28px;
 }
 
 .history-cell:filled:hover {
@@ -582,7 +607,7 @@
 
 .history-cell.history-step-current {
     -fx-background-color: -color-accent-subtle;
-    -fx-border-color: -color-accent-emphasis;
+    -fx-border-color: -color-accent-fg;
 }
 
 .history-cell.history-step-undone {
@@ -643,7 +668,7 @@
 }
 
 .histogram-header-bar {
-    -fx-padding: 4px 10px;
+    -fx-padding: 6px 12px 4px 12px;
 }
 
 .histogram-mode-combo {
@@ -653,7 +678,7 @@
 }
 
 .histogram-panel-body {
-    -fx-padding: 5px 10px 6px 10px;
+    -fx-padding: 4px 12px 8px 12px;
 }
 
 .histogram-canvas-frame {
@@ -661,7 +686,7 @@
     -fx-border-width: 1px;
     -fx-border-radius: 4px;
     -fx-background-radius: 4px;
-    -fx-background-color: -color-bg-default;
+    -fx-background-color: -photonest-plot;
 }
 
 .histogram-placeholder {
@@ -718,7 +743,7 @@
     -fx-border-width: 1px;
     -fx-border-radius: 4px;
     -fx-background-radius: 4px;
-    -fx-background-color: #181b20;
+    -fx-background-color: #191919;
     -fx-padding: 1px;
 }
 
@@ -752,7 +777,7 @@
     -fx-border-width: 1px;
     -fx-border-radius: 2px;
     -fx-background-radius: 2px;
-    -fx-background-color: #1b1e23;
+    -fx-background-color: -color-bg-inset;
     -fx-cursor: hand;
 }
 
@@ -802,7 +827,7 @@
 /* Phase 7 Empty State Clear Recent, Shortcuts Dialog & Theme Surround */
 .clear-recent-button {
     -fx-background-color: transparent;
-    -fx-text-fill: #9ca3af;
+    -fx-text-fill: -color-fg-muted;
     -fx-font-size: 11px;
     -fx-padding: 2px 6px;
     -fx-background-radius: 4px;
@@ -810,13 +835,8 @@
 }
 
 .clear-recent-button:hover {
-    -fx-background-color: #30363d;
-    -fx-text-fill: #ffffff;
-}
-
-.theme-light .canvas-surround,
-.theme-light .editor-tabs > .tab-content-area {
-    -fx-background-color: #3f3f46;
+    -fx-background-color: -color-neutral-subtle;
+    -fx-text-fill: -color-fg-default;
 }
 
 .shortcuts-dialog {
@@ -857,4 +877,55 @@
 .shortcuts-desc {
     -fx-text-fill: -color-fg-muted;
     -fx-font-size: 12px;
+}
+
+/* Compact controls */
+.slider {
+    -color-slider-thumb: -photonest-slider-thumb;
+    -color-slider-thumb-border: -photonest-slider-thumb;
+    -color-slider-track: -photonest-slider-track;
+}
+
+.slider:horizontal > .thumb {
+    -fx-padding: 7px;
+}
+
+.slider:horizontal > .track {
+    -fx-padding: 7px 0 7px 0;
+    -fx-background-insets: 0, 5px 0 5px 0;
+}
+
+.slider:focused > .thumb {
+    -fx-background-color: -color-accent-fg, -photonest-slider-thumb;
+}
+
+/* Each channel slider shows the colour it adds. */
+.color-slider-red > .track {
+    -fx-background-color: transparent, linear-gradient(to right, #1a0000, #ff3b30);
+}
+
+.color-slider-green > .track {
+    -fx-background-color: transparent, linear-gradient(to right, #001a05, #30c552);
+}
+
+.color-slider-blue > .track {
+    -fx-background-color: transparent, linear-gradient(to right, #00081a, #3478f6);
+}
+
+.layers-controls .combo-box,
+.histogram-panel .combo-box,
+.tool-options-bar .combo-box {
+    -fx-font-size: 12px;
+}
+
+.layers-controls .combo-box-base > .arrow-button,
+.histogram-panel .combo-box-base > .arrow-button,
+.tool-options-bar .combo-box-base > .arrow-button {
+    -fx-padding: 4px 8px;
+}
+
+.layers-controls .combo-box > .list-cell,
+.histogram-panel .combo-box > .list-cell,
+.tool-options-bar .combo-box > .list-cell {
+    -fx-padding: 4px 8px;
 }

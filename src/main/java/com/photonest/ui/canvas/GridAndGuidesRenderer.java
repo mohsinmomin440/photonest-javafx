@@ -27,12 +27,12 @@ public final class GridAndGuidesRenderer {
     private static final Color GRID_COLOR = Color.rgb(180, 180, 180, 0.28);
     private static final Color GUIDE_COLOR = Color.web("#22D3EE");
     private static final Color GUIDE_PREVIEW_COLOR = Color.web("#38BDF8", 0.85);
-    private static final Color RULER_BG_DARK = Color.web("#252526");
-    private static final Color RULER_BG_LIGHT = Color.web("#e5e7eb");
+    private static final Color RULER_BG_DARK = Color.web("#2a2a2a");
+    private static final Color RULER_BG_LIGHT = Color.web("#f3f3f3");
     private static final Color RULER_BORDER_DARK = Color.web("#444444");
-    private static final Color RULER_BORDER_LIGHT = Color.web("#cbd5e1");
-    private static final Color RULER_TICK_DARK = Color.web("#a1a1aa");
-    private static final Color RULER_TICK_LIGHT = Color.web("#475569");
+    private static final Color RULER_BORDER_LIGHT = Color.web("#c9c9c9");
+    private static final Color RULER_TICK_DARK = Color.web("#a8a8a8");
+    private static final Color RULER_TICK_LIGHT = Color.web("#5c5c5c");
     private static final Font RULER_FONT = Font.font(9.5);
 
     private GridAndGuidesRenderer() {}

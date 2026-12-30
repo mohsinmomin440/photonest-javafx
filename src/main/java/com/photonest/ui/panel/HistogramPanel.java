@@ -43,8 +43,8 @@ public final class HistogramPanel extends VBox {
     private static final double DEFAULT_CANVAS_WIDTH = 256.0;
     private static final double CANVAS_HEIGHT = 60.0;
     private static final long SYNC_REFRESH_AREA_THRESHOLD = 262_144L;
-    private static final Color DARK_CANVAS_BG = Color.web("#181b20");
-    private static final Color LIGHT_CANVAS_BG = Color.web("#f3f4f6");
+    private static final Color DARK_CANVAS_BG = Color.web("#191919");
+    private static final Color LIGHT_CANVAS_BG = Color.web("#ffffff");
 
     private final EditorContext context;
     private final ComboBox<HistogramRenderer.DisplayMode> modeCombo = new ComboBox<>();
@@ -103,6 +103,9 @@ public final class HistogramPanel extends VBox {
         placeholderLabel.getStyleClass().add("histogram-placeholder");
 
         canvasFrame.getStyleClass().add("histogram-canvas-frame");
+        // Otherwise the canvas width becomes the minimum width and the panel can never shrink.
+        canvasFrame.setMinWidth(0.0);
+        canvasFrame.setPrefWidth(DEFAULT_CANVAS_WIDTH);
         canvasFrame.setMinHeight(CANVAS_HEIGHT);
         canvasFrame.setPrefHeight(CANVAS_HEIGHT);
         canvasFrame.setMaxHeight(CANVAS_HEIGHT);

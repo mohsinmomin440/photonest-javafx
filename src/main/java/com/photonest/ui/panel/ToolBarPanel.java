@@ -18,6 +18,7 @@ import javafx.scene.control.Toggle;
 import javafx.scene.control.ToggleButton;
 import javafx.scene.control.ToggleGroup;
 import javafx.scene.control.Tooltip;
+import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Pane;
 import javafx.scene.layout.Priority;
@@ -31,6 +32,8 @@ import javafx.scene.shape.Rectangle;
  * foreground/background colour swatch widget and Swap ({@code X}) / Reset ({@code D}) controls.
  */
 public final class ToolBarPanel extends VBox {
+
+    private static final int TOOL_COLUMNS = 2;
 
     private final EditorContext context;
     private final EditorActions actions;
@@ -120,7 +123,13 @@ public final class ToolBarPanel extends VBox {
         context.backgroundArgbProperty().removeListener(bgListener);
     }
 
+    /** Two columns, so that every tool and the colour swatches fit at the minimum window height. */
     private void buildToolButtons() {
+        GridPane grid = new GridPane();
+        grid.setHgap(2);
+        grid.setVgap(2);
+        grid.setAlignment(Pos.TOP_CENTER);
+        int index = 0;
         for (ToolRegistry.Entry entry : context.toolRegistry().entries()) {
             Tool tool = entry.tool();
             ToggleButton button = new ToggleButton();
@@ -137,8 +146,10 @@ public final class ToolBarPanel extends VBox {
 
             buttonsByToolId.put(tool.id(), button);
             toolsByButton.put(button, tool);
-            getChildren().add(button);
+            grid.add(button, index % TOOL_COLUMNS, index / TOOL_COLUMNS);
+            index++;
         }
+        getChildren().add(grid);
 
         toolGroup.selectedToggleProperty().addListener((obs, oldToggle, newToggle) -> {
             if (syncingFromModel) {

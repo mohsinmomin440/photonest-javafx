@@ -3,10 +3,12 @@ package com.photonest.app;
 import atlantafx.base.theme.PrimerDark;
 import atlantafx.base.theme.PrimerLight;
 import com.photonest.session.EditorContext;
+import com.photonest.ui.AppLogo;
 import com.photonest.ui.MainWindow;
 import java.lang.System.Logger;
 import java.lang.System.Logger.Level;
 import java.net.URL;
+import java.util.Objects;
 import java.util.concurrent.atomic.AtomicBoolean;
 import javafx.application.Application;
 import javafx.application.Platform;
@@ -24,7 +26,7 @@ public final class App extends Application {
     private static final Logger LOGGER = System.getLogger(App.class.getName());
     private static final double MIN_WIDTH = 1100.0;
     private static final double MIN_HEIGHT = 700.0;
-    private static final String STYLESHEET_PATH = "/com/photonest/css/app.css";
+    private static final String CSS_FOLDER = "/com/photonest/css/";
 
     private final AtomicBoolean errorDialogOpen = new AtomicBoolean(false);
     private final Settings settings = new Settings();
@@ -40,18 +42,15 @@ public final class App extends Application {
         EditorContext context = new EditorContext();
         this.editorContext = context;
         settings.loadInto(context);
-        applyTheme(context.isDarkTheme());
-        context.darkThemeProperty().addListener((obs, oldVal, isDark) -> applyTheme(isDark));
 
         MainWindow root = new MainWindow(context);
         this.mainWindow = root;
         Scene scene = new Scene(root, MIN_WIDTH, MIN_HEIGHT);
-        URL cssUrl = App.class.getResource(STYLESHEET_PATH);
-        if (cssUrl != null) {
-            scene.getStylesheets().add(cssUrl.toExternalForm());
-        }
+        applyTheme(scene, context.isDarkTheme());
+        context.darkThemeProperty().addListener((obs, oldVal, isDark) -> applyTheme(scene, isDark));
 
         stage.setTitle("Photonest");
+        stage.getIcons().addAll(AppLogo.windowIcons());
         stage.setMinWidth(MIN_WIDTH);
         stage.setMinHeight(MIN_HEIGHT);
         settings.applyWindowBounds(stage, MIN_WIDTH, MIN_HEIGHT);
@@ -84,11 +83,19 @@ public final class App extends Application {
         }
     }
 
-    private void applyTheme(boolean dark) {
+    /** Base AtlantaFX theme, then the Photonest palette, then the layout rules that use both. */
+    public static void applyTheme(Scene scene, boolean dark) {
         String stylesheet = dark
                 ? new PrimerDark().getUserAgentStylesheet()
                 : new PrimerLight().getUserAgentStylesheet();
         Application.setUserAgentStylesheet(stylesheet);
+        scene.getStylesheets().setAll(
+                cssUrl(dark ? "theme-dark.css" : "theme-light.css"), cssUrl("app.css"));
+    }
+
+    private static String cssUrl(String fileName) {
+        URL url = App.class.getResource(CSS_FOLDER + fileName);
+        return Objects.requireNonNull(url, () -> "Missing stylesheet " + fileName).toExternalForm();
     }
 
     private void installExceptionHandler() {

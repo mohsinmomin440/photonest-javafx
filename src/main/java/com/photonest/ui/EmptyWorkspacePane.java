@@ -73,7 +73,7 @@ final class EmptyWorkspacePane extends VBox {
         Label dropHint = new Label("Drag and drop PNG, JPG, BMP, or GIF images here");
         dropHint.getStyleClass().add("drop-hint");
 
-        getChildren().addAll(titleLabel, subtitleLabel, actionButtons, recentFilesBox, dropHint);
+        getChildren().addAll(AppLogo.create(64), titleLabel, subtitleLabel, actionButtons, recentFilesBox, dropHint);
         context.recentFiles().addListener(recentFilesListener);
         rebuildRecentFiles();
     }

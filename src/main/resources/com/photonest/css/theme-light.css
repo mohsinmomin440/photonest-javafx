@@ -1,0 +1,50 @@
+/* Photonest light palette: neutral greys (no colour cast beside photos) and one teal accent. */
+.root {
+    -fx-font-size: 13px;
+
+    -color-base-5: #8a8a8a;
+    -color-base-6: #dedede;
+    -color-base-7: #e6e6e6;
+    -color-base-8: #f3f3f3;
+    -color-base-9: #ffffff;
+
+    -color-bg-default: #ffffff;
+    -color-bg-overlay: #ffffff;
+    -color-bg-subtle: #f3f3f3;
+    -color-bg-inset: #e9e9e9;
+
+    -color-fg-default: #1f1f1f;
+    -color-fg-muted: #5c5c5c;
+    -color-fg-subtle: #757575;
+    -color-fg-emphasis: #ffffff;
+
+    -color-border-default: #c9c9c9;
+    -color-border-muted: #dcdcdc;
+    -color-border-subtle: #e2e2e2;
+    -color-shadow-default: rgba(0, 0, 0, 0.22);
+
+    -color-neutral-emphasis-plus: #5c5c5c;
+    -color-neutral-emphasis: #757575;
+    -color-neutral-muted: rgba(0, 0, 0, 0.13);
+    -color-neutral-subtle: rgba(0, 0, 0, 0.06);
+
+    -color-accent-0: #dff6f2;
+    -color-accent-1: #b4e8e0;
+    -color-accent-2: #7fd3c8;
+    -color-accent-3: #41b3a5;
+    -color-accent-4: #1a9083;
+    -color-accent-5: #0b7268;
+    -color-accent-6: #095c54;
+    -color-accent-7: #074841;
+    -color-accent-8: #053530;
+    -color-accent-9: #032320;
+    -color-accent-fg: #0b7268;
+    -color-accent-emphasis: #0b7268;
+    -color-accent-muted: rgba(11, 114, 104, 0.4);
+    -color-accent-subtle: rgba(11, 114, 104, 0.13);
+
+    -photonest-surround: #c6c6c6;
+    -photonest-plot: #ffffff;
+    -photonest-slider-track: #c4c4c4;
+    -photonest-slider-thumb: #0b7268;
+}
