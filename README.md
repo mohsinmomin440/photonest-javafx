@@ -2,9 +2,9 @@
 
 A layered image editor for the desktop, built with Java 21 and JavaFX 21. The compositing engine, 12 blend modes, tile-based stroke engine, selections, transforms, adjustments, filters, non-destructive masks/groups, text/shape rasterization, and `.pnest` project persistence are written from scratch.
 
-**Download for Windows:** [Photonest 1.0.1](https://github.com/mohsinmomin440/photonest-javafx/releases/tag/v1.0.1). Extract the zip and run `Photonest.exe`; Java is not required.
+**Download for Windows:** [Photonest 1.0.2](https://github.com/mohsinmomin440/photonest-javafx/releases/tag/v1.0.2). Extract the zip and run `Photonest.exe`; Java is not required.
 
-**Status:** `v1.0.1` released. See [docs/08-PROGRESS.md](docs/08-PROGRESS.md) for verified test and performance results.
+**Status:** `v1.0.2` released. See [docs/08-PROGRESS.md](docs/08-PROGRESS.md) for verified test and performance results.
 
 ![Photonest Workspace](docs/screenshots/photonest-workspace.png)
 

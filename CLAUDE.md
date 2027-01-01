@@ -17,7 +17,7 @@ The project rules, basic commands, style and git conventions are in AGENTS.md an
 
 ## Status
 
-All phases in `docs/06-PHASES.md` are done; the latest release tag is v1.0.1. `docs/08-PROGRESS.md` holds the decisions table, known gaps, and the extras skipped on purpose (X06, U04, U05, U06).
+All phases in `docs/06-PHASES.md` are done; the latest release tag is v1.0.2. `docs/08-PROGRESS.md` holds the decisions table, known gaps, and the extras skipped on purpose (X06, U04, U05, U06).
 
 ## Architecture
 
