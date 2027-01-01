@@ -1,6 +1,6 @@
 # 05. UI specification
 
-Theme: AtlantaFX `PrimerDark` (default) and `PrimerLight`. The canvas surround is neutral grey in both, so colours are judged correctly. One teal accent on neutral grey panels. Colours are defined only in `theme-dark.css` and `theme-light.css` (same names in both); layout and control styles go in `app.css`; no inline styles. The tool strip has two columns, and the histogram hides when the window is too short for it.
+Theme: AtlantaFX `PrimerDark` (default) and `PrimerLight`. The canvas surround is neutral grey in both, so colours are judged correctly. One amber accent on neutral grey panels. Gradients (amber to orange, or grey for secondary) are used only on push buttons and the selected tool. Colours are defined only in `theme-dark.css` and `theme-light.css` (same names in both); layout and control styles go in `app.css`; no inline styles. The tool strip has two columns, and the histogram hides when the window is too short for it.
 
 ```
 +--------------------------------------------------------------+

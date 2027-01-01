@@ -59,11 +59,11 @@
 }
 
 .tool-button:selected {
-    -fx-background-color: -color-accent-emphasis;
+    -fx-background-color: linear-gradient(to bottom, -photonest-primary-top, -photonest-primary-bottom);
 }
 
 .tool-button:selected .icon-svg {
-    -fx-fill: -color-fg-emphasis;
+    -fx-fill: -photonest-primary-text;
 }
 
 .tool-button:focused {
@@ -249,7 +249,7 @@
 }
 
 .layer-cell:filled:selected {
-    -fx-background-color: -color-accent-subtle;
+    -fx-background-color: -color-neutral-muted;
     -fx-border-color: -color-accent-fg;
 }
 
@@ -530,7 +530,7 @@
 }
 
 .color-slot-button:selected {
-    -fx-background-color: -color-accent-subtle;
+    -fx-background-color: -color-neutral-muted;
     -fx-border-color: -color-accent-fg;
     -fx-border-width: 1px;
     -fx-border-radius: 4px;
@@ -606,7 +606,7 @@
 }
 
 .history-cell.history-step-current {
-    -fx-background-color: -color-accent-subtle;
+    -fx-background-color: -color-neutral-muted;
     -fx-border-color: -color-accent-fg;
 }
 
@@ -877,6 +877,62 @@
 .shortcuts-desc {
     -fx-text-fill: -color-fg-muted;
     -fx-font-size: 12px;
+}
+
+/* Gradients are for push buttons and the selected tool only; panels, lists and sliders stay flat. */
+.empty-action-button,
+.tool-option-button,
+.filter-reset-button,
+.filter-remove-point-button,
+.status-cancel-button,
+.dialog-pane > .button-bar > .container > .button {
+    -fx-background-color: -color-border-default,
+        linear-gradient(to bottom, -photonest-button-top, -photonest-button-bottom);
+    -fx-background-insets: 0, 1px;
+    -fx-background-radius: 5px, 4px;
+    -fx-text-fill: -color-fg-default;
+}
+
+.empty-action-button:hover,
+.tool-option-button:hover,
+.filter-reset-button:hover,
+.filter-remove-point-button:hover,
+.status-cancel-button:hover,
+.dialog-pane > .button-bar > .container > .button:hover {
+    -fx-background-color: -color-border-default,
+        linear-gradient(to bottom, -photonest-button-hover-top, -photonest-button-hover-bottom);
+}
+
+.button.accent,
+.dialog-pane > .button-bar > .container > .button:default {
+    -fx-background-color: linear-gradient(to bottom, -photonest-primary-top, -photonest-primary-bottom);
+    -fx-background-insets: 0;
+    -fx-background-radius: 5px;
+    -fx-text-fill: -photonest-primary-text;
+    -fx-font-weight: bold;
+}
+
+.button.accent:hover,
+.dialog-pane > .button-bar > .container > .button:default:hover {
+    -fx-background-color: linear-gradient(to bottom, -photonest-primary-hover-top, -photonest-primary-hover-bottom);
+}
+
+/* Pressed: the gradient flips, so the button looks pushed in. */
+.button.accent:pressed,
+.dialog-pane > .button-bar > .container > .button:default:pressed {
+    -fx-background-color: linear-gradient(to bottom, -photonest-primary-bottom, -photonest-primary-top);
+}
+
+.empty-action-button:focused,
+.tool-option-button:focused,
+.tool-option-primary-button:focused,
+.filter-reset-button:focused,
+.filter-remove-point-button:focused,
+.status-cancel-button:focused,
+.dialog-pane > .button-bar > .container > .button:focused {
+    -fx-border-color: -color-fg-default;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 5px;
 }
 
 /* Compact controls */

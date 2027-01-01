@@ -15,7 +15,7 @@ import javafx.scene.shape.Rectangle;
 import javafx.scene.shape.SVGPath;
 import javafx.scene.transform.Scale;
 
-/** Original Photonest mark: a sun over two layered hills on a teal tile. */
+/** Original Photonest mark: a sun over two layered hills on a deep blue tile. */
 public final class AppLogo {
 
     /** The mark is drawn on a 64 x 64 grid and scaled to the requested size. */
@@ -44,18 +44,18 @@ public final class AppLogo {
     }
 
     private static Group mark(double size) {
-        Rectangle tile = new Rectangle(GRID, GRID, Color.web("#0f7f74"));
+        Rectangle tile = new Rectangle(GRID, GRID, Color.web("#1d4260"));
         tile.setArcWidth(28);
         tile.setArcHeight(28);
 
-        Circle sun = new Circle(43, 21, 8, Color.web("#ffd58a"));
+        Circle sun = new Circle(43, 21, 8, Color.web("#ffc04d"));
 
         SVGPath back = new SVGPath();
         back.setContent("M0 42 L20 24 L42 46 L64 34 L64 64 L0 64 Z");
-        back.setFill(Color.web("#7fe0d2"));
+        back.setFill(Color.web("#f2702f"));
         SVGPath front = new SVGPath();
         front.setContent("M0 54 L16 42 L34 56 L50 44 L64 54 L64 64 L0 64 Z");
-        front.setFill(Color.web("#f4fffd"));
+        front.setFill(Color.web("#fff1e0"));
         Group hills = new Group(back, front);
         Rectangle clip = new Rectangle(GRID, GRID);
         clip.setArcWidth(28);
