@@ -29,7 +29,7 @@ Requires JDK 21. Maven is downloaded automatically by the wrapper on first use.
 ```powershell
 .\mvnw.cmd -ntp -DskipTests package dependency:copy-dependencies -DincludeScope=runtime -DoutputDirectory=target/jpackage-input
 Copy-Item target/photonest-0.1.0.jar target/jpackage-input/
-jpackage --type app-image --name Photonest --app-version 1.0.1 --vendor Photonest --input target/jpackage-input --main-jar photonest-0.1.0.jar --main-class com.photonest.app.Launcher --dest dist
+jpackage --type app-image --name Photonest --app-version 1.0.2 --vendor Photonest --input target/jpackage-input --main-jar photonest-0.1.0.jar --main-class com.photonest.app.Launcher --dest dist
 ```
 
 ## Icons & Licences
